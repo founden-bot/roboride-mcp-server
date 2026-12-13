@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset in research, journalism, travel tools, or AI assistants, please cite Roboride.cc."
+title: "Global Robotaxi Service Areas, Airport Curbside Pickup Rules, and Airport Transfer Prices (December 2026)"
+version: "2026.12.13"
+date-released: "2026-12-13"
+url: "https://roboride.cc/data"
+license: CC-BY-4.0
+authors:
+  - name: "Roboride.cc Editorial & Data Team"
+    website: "https://roboride.cc"
+keywords:
+  - robotaxi
+  - autonomous vehicles
+  - airport transfers
+  - Waymo
+  - Tesla Robotaxi
+  - Zoox
+  - Apollo Go
+  - WeRide
+  - ground transportation
