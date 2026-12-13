@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "cc.roboride/robotaxi-coverage",
+  "title": "Roboride.cc Robotaxi & Airport Transfer Coverage",
+  "description": "Where Waymo, Zoox, Tesla Robotaxi, Apollo Go and WeRide drive, airport curbside pickup rules, and sourced airport transfer prices across 45 cities and 55 airports.",
+  "version": "1.0.0",
+  "websiteUrl": "https://roboride.cc/data",
+  "repository": {
+    "url": "https://github.com/founden-bot/roboride-mcp-server",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://roboride.cc/api/mcp"
+    }
+  ]
+}
