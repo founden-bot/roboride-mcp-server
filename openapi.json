@@ -1,0 +1,127 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Roboride.cc Open Robotaxi & Airport Transfer Data API",
+    "version": "1.0.0",
+    "description": "Free, read-only public API for global robotaxi coverage (Waymo, Tesla Robotaxi, Zoox, Apollo Go, WeRide, Verne), airport curbside pickup rules, sourced pre-booked airport transfer prices, and live A-to-B ride fare estimation.",
+    "contact": {
+      "name": "Roboride.cc",
+      "url": "https://roboride.cc",
+      "email": "hello@roboride.cc"
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://roboride.cc",
+      "description": "Production"
+    }
+  ],
+  "paths": {
+    "/data/robotaxi-coverage.json": {
+      "get": {
+        "operationId": "getRobotaxiCoverageJson",
+        "summary": "Full global robotaxi city & airport coverage JSON",
+        "responses": {
+          "200": {
+            "description": "Structured JSON coverage and transfer pricing snapshot"
+          }
+        }
+      }
+    },
+    "/data/robotaxi-cities.csv": {
+      "get": {
+        "operationId": "getRobotaxiCitiesCsv",
+        "summary": "Global robotaxi cities dataset (CSV)",
+        "responses": {
+          "200": {
+            "description": "CSV table of 45 global cities"
+          }
+        }
+      }
+    },
+    "/data/robotaxi-airports.csv": {
+      "get": {
+        "operationId": "getRobotaxiAirportsCsv",
+        "summary": "Global airports robotaxi pickup & transfer prices dataset (CSV)",
+        "responses": {
+          "200": {
+            "description": "CSV table of 55 major global airports"
+          }
+        }
+      }
+    },
+    "/api/rides/quote": {
+      "get": {
+        "operationId": "getRideQuote",
+        "summary": "Live road-routed fare and geofence eligibility estimate between two coordinates",
+        "parameters": [
+          {
+            "name": "fromLat",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "number"
+            },
+            "example": 37.7749
+          },
+          {
+            "name": "fromLng",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "number"
+            },
+            "example": -122.4194
+          },
+          {
+            "name": "toLat",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "number"
+            },
+            "example": 37.6213
+          },
+          {
+            "name": "toLng",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "number"
+            },
+            "example": -122.379
+          },
+          {
+            "name": "passengers",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "default": 1
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Route geometry, geofence check, and operator fare estimates"
+          }
+        }
+      }
+    },
+    "/api/mcp": {
+      "post": {
+        "operationId": "callMcpServer",
+        "summary": "Model Context Protocol (MCP) Streamable HTTP JSON-RPC 2.0 endpoint",
+        "responses": {
+          "200": {
+            "description": "JSON-RPC 2.0 MCP tool response"
+          }
+        }
+      }
+    }
+  }
+}
