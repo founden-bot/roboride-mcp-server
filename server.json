@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "cc.roboride/robotaxi-coverage",
-  "title": "Roboride.cc Robotaxi & Airport Transfer Coverage",
-  "description": "Where Waymo, Zoox, Tesla Robotaxi, Apollo Go and WeRide drive, airport curbside pickup rules, and sourced airport transfer prices across 45 cities and 55 airports.",
-  "version": "1.0.0",
+  "title": "Roboride.cc: Robotaxi, Holiday Airport & 2026-27 Ski Transfers",
+  "description": "Read-only MCP server covering global robotaxi zones (Waymo, Zoox, Tesla Robotaxi, Apollo Go, WeRide), airport pickup rules across 73 hubs, Dec 20-Jan 5 holiday airport services (transfers, US/UK parking, lounges, luggage), and verified Winter 2026-27 European & US ski transfer prices across GVA, ZRH, INN, SZG, MXP, TRN, MUC, LYS, VCE, VRN & DEN/SLC.",
+  "version": "1.2.0",
   "websiteUrl": "https://roboride.cc/data",
   "repository": {
     "url": "https://github.com/founden-bot/roboride-mcp-server",
