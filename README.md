@@ -1,31 +1,37 @@
-# Roboride.cc Public MCP Server & OpenAPI 3.1.0 Specification (`cc.roboride/robotaxi-coverage`)
+# Roboride.cc Public MCP Server (`cc.roboride/robotaxi-coverage`)
 
-Live, zero-authentication Streamable HTTP Model Context Protocol (MCP) server for AI assistants (Claude, ChatGPT, Cursor, Windsurf, Goose, OpenAI Agents) providing:
+Free, unauthenticated, read-only **Model Context Protocol (MCP)** server over Streamable HTTP JSON-RPC 2.0 (`https://roboride.cc/api/mcp`).
 
-1. **Winter 2026-27 Ski Airport Transfer Prices (`check_ski_transfer`)**: 108 verified Alpine & Canadian private transfer routes (Geneva GVA, Zurich ZRH, Innsbruck INN, Salzburg SZG, Lyon LYS, Turin TRN, Grenoble GNB, Chambery CMF, Munich MUC, Milan MXP, Venice VCE, Verona VRN, Barcelona BCN, Vancouver YVR) + 28 US ski routes (Denver DEN, Eagle EGE, Salt Lake City SLC, Jackson Hole JAC, Reno-Tahoe RNO) across 94 ski resorts.
-2. **Live Holiday Flight-Arrival Transfer Quotes**: Real-time pricing & luggage/vehicle availability for Christmas Eve, Christmas Day, Boxing Day, and New Year's Eve arrivals (`/api/rides/arrival`), plus UK Dec 25 zero-train alternatives.
-3. **Global Robotaxi Coverage & Airport Curbside Pickup Rules**: Active operating zones (Waymo, Zoox, Tesla Robotaxi, Apollo Go, WeRide) across 45 cities and 73 global airports.
-4. **Verified Reader Promo Codes & 51-Airport Lounge Passes**: Including Kiwitaxi code `Roboride` (valid through Jan 10, 2027) and LoungePair walk-up day passes across 51 airports.
-
-## Connect Instantly (No API Key Required)
-
-- **Streamable HTTP MCP Endpoint:** `https://roboride.cc/api/mcp`
-- **MCP Discovery Manifest:** `https://roboride.cc/.well-known/mcp.json`
+## Endpoint & Discovery
+- **MCP Endpoint:** `https://roboride.cc/api/mcp`
+- **MCP Discovery Card:** `https://roboride.cc/.well-known/mcp.json`
 - **A2A Agent Card:** `https://roboride.cc/.well-known/agent-card.json`
-- **LLMs Directory:** `https://roboride.cc/llms.txt`
-- **Official MCP Registry ID:** `cc.roboride/robotaxi-coverage`
+- **Open Datasets (CC BY 4.0):** `https://roboride.cc/data` (`/data/ski-transfers.json`, `/data/holiday-airport-services.json`, `/data/robotaxi-coverage.json`, `/data/holiday-promo-codes.json`)
+- **LLM Index:** `https://roboride.cc/llms.txt`
 
-## Live CC BY 4.0 Open Data Endpoints
+## 7 Read-Only Tools
+1. `check_airport_robotaxi`: Terminal/curbside pickup rules, hours, transfer baseline, and holiday services across **73 global airports**.
+2. `check_holiday_airport_services`: Dec 19 to Jan 3 Christmas & New Year rail/surge notices, fixed transfers (Kiwitaxi code `Roboride`, Welcome Pickups, SunTransfers), US/UK off-airport parking, LoungePair day passes, and luggage storage (Qeepl code `SJJGKIOS`, Radical Storage `blog10`, Bounce).
+3. `check_ski_transfer`: Verified Winter 2026-27 airport-to-ski-resort whole-car prices across **14 European & Canadian airports** (GVA, ZRH, INN, SZG, MXP, TRN, LYS, MUC, GNB, CMF, VCE, VRN, BCN, YVR to 66 resorts) and **5 US ski hubs** (DEN, SLC, EGE, JAC, RNO to 28 resorts), plus multi-modal rail/bus (Omio, Flibco), winter-tire car rentals (DiscoverCars), ski-bag storage, and terminal lounges.
+4. `check_city_robotaxi`: Live city geofence status, Waymo invite status, and freeway status across 45+ global cities.
+5. `list_robotaxi_airports`: Filter all 73 tracked airports by pickup status or country.
+6. `list_robotaxi_cities`: Filter tracked cities by status or operator.
+7. `compare_robotaxi_operators`: Fleet facts for Waymo, Tesla Robotaxi, Zoox, Motional, Apollo Go, WeRide, and Wayve.
 
-- Ski Transfers JSON: `https://roboride.cc/data/ski-transfers.json`
-- Ski Transfers CSV: `https://roboride.cc/data/ski-transfers.csv`
-- Holiday Promo Codes JSON: `https://roboride.cc/data/holiday-promo-codes.json`
-- Global Airports CSV: `https://roboride.cc/data/robotaxi-airports.csv`
-- Global Robotaxi Coverage JSON: `https://roboride.cc/data/robotaxi-coverage.json`
+## Dec 20 to Jan 5 European Ski Transfer Quick Links
+- **Full Ski Transfers Hub (108 Alpine + 28 US routes):** https://roboride.cc/ski-transfers
+- **Geneva (GVA, 22 resorts from EUR 190):** https://roboride.cc/blog/geneva-airport-to-chamonix-morzine-val-thorens-ski-transfers-2026-27
+- **Innsbruck (INN), Salzburg (SZG), Munich (MUC) & Zurich (ZRH):** https://roboride.cc/blog/innsbruck-salzburg-zurich-austria-ski-transfers-2026-27
+- **Milan Malpensa (MXP) & Turin (TRN) Italian Alps:** https://roboride.cc/blog/milan-malpensa-turin-ski-transfers-mxp-trn-cervinia-sestriere-2026-27
+- **Holiday Airport Rides Hub:** https://roboride.cc/holiday-airport-rides
 
-## Interactive Traveler Hubs
-
-- [Winter 2026-27 Ski Airport Transfers Hub](https://roboride.cc/ski-transfers)
-- [Christmas & New Year 2026 Holiday Airport Rides](https://roboride.cc/holiday-airport-rides)
-- [51-Airport Walk-Up Lounge Passes (LoungePair)](https://roboride.cc/providers/loungepair)
-- [Verified Holiday Promo Codes](https://roboride.cc/deals)
+## Client Config
+```json
+{
+  "mcpServers": {
+    "roboride": {
+      "url": "https://roboride.cc/api/mcp"
+    }
+  }
+}
+```
