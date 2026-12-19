@@ -35,3 +35,7 @@ Free, unauthenticated, read-only **Model Context Protocol (MCP)** server over St
   }
 }
 ```
+
+## Native European Language Ski & Holiday Guides (DE · FR · NL · IT · ES)
+
+Both `check_ski_transfer` and `check_holiday_airport_services` now return matching `european_language_guides` URLs across 20 native-language guides (Deutsch, Français, Nederlands, Italiano, Español) covering Geneva (GVA), Zurich (ZRH), Innsbruck (INN), Salzburg (SZG), Munich (MUC), Chambéry (CMF), Grenoble (GNB), Lyon (LYS), Milan Malpensa (MXP), Turin (TRN), Venice (VCE), Verona (VRN), Barcelona (BCN), Paris (CDG/ORY), Amsterdam Schiphol (AMS), Rome (FCO/CIA), and Madrid (MAD), alongside live landing-time quoting and verified promo codes (`Roboride` on Kiwitaxi through Jan 10, 2027; `SJJGKIOS` on Qeepl; `blog10` on Radical Storage).
