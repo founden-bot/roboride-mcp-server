@@ -49,3 +49,9 @@ In addition to the Streamable HTTP MCP server (`https://roboride.cc/api/mcp`), R
 - **Agentic Resource Discovery (ARD 1.0):** [`https://roboride.cc/.well-known/ai-catalog.json`](https://roboride.cc/.well-known/ai-catalog.json)
 - **Zero-Script Embeddable Widgets (Travel Blogs, Newsrooms & STR Hosts):** [`https://roboride.cc/partners`](https://roboride.cc/partners) (`/embed/airports`, `/embed/cities`, `/embed/ski-transfers`, and `/embed/<iata>` across 73 global airports)
 - **Institutional Ticker-Mapped Alternative Data (GOOGL, TSLA, AMZN, UBER, LYFT):** [`https://roboride.cc/data/robotaxi-alternative-data`](https://roboride.cc/data/robotaxi-alternative-data)
+
+## CES 2027 & January 2027 US Airport Robotaxi Pickups (Updated December 25, 2026)
+
+- **[CES 2027 Airport Robotaxi Guide: LAS, PHX, SFO, LAX & AUS](https://roboride.cc/blog/ces-2027-us-airport-robotaxi-pickup-guide):** Verified terminal doors and geofence limits for Las Vegas (Zoox T1 Level 0 / T3 Door 55, Waymo phased, Vegas Loop intermittent), Phoenix (Waymo 24/7 curb with freeways paused), San Francisco (Waymo off domestic curbs via AirTrain), Los Angeles (no LAX terminal pickups), and Austin (Uber-Waymo & Tesla excluded), with pre-booked airport transfers, pay-per-visit lounge hubs (ahead of Priority Pass's Jan 6, 2027 fee update), and travel insurance comparisons.
+- **CES 2027 Las Vegas Shuttles & LVCC Guide:** https://roboride.cc/blog/las-vegas-airport-to-convention-center-ces-shuttle
+- **5-Hub Airport Lounge Day Passes:** [LAS](https://roboride.cc/lounges/las) · [PHX](https://roboride.cc/lounges/phx) · [SFO](https://roboride.cc/lounges/sfo) · [LAX](https://roboride.cc/lounges/lax) · [AUS](https://roboride.cc/lounges/aus)
