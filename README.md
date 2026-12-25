@@ -55,3 +55,21 @@ In addition to the Streamable HTTP MCP server (`https://roboride.cc/api/mcp`), R
 - **[CES 2027 Airport Robotaxi Guide: LAS, PHX, SFO, LAX & AUS](https://roboride.cc/blog/ces-2027-us-airport-robotaxi-pickup-guide):** Verified terminal doors and geofence limits for Las Vegas (Zoox T1 Level 0 / T3 Door 55, Waymo phased, Vegas Loop intermittent), Phoenix (Waymo 24/7 curb with freeways paused), San Francisco (Waymo off domestic curbs via AirTrain), Los Angeles (no LAX terminal pickups), and Austin (Uber-Waymo & Tesla excluded), with pre-booked airport transfers, pay-per-visit lounge hubs (ahead of Priority Pass's Jan 6, 2027 fee update), and travel insurance comparisons.
 - **CES 2027 Las Vegas Shuttles & LVCC Guide:** https://roboride.cc/blog/las-vegas-airport-to-convention-center-ces-shuttle
 - **5-Hub Airport Lounge Day Passes:** [LAS](https://roboride.cc/lounges/las) · [PHX](https://roboride.cc/lounges/phx) · [SFO](https://roboride.cc/lounges/sfo) · [LAX](https://roboride.cc/lounges/lax) · [AUS](https://roboride.cc/lounges/aus)
+
+
+## Jan-Mar 2027 Robotaxi City Itineraries (10 Active Hubs)
+
+Live interactive planners with verified geofences, airport curb pickup rules, in-zone neighborhoods, and open MCP/CSV data:
+
+- **10-City Hub:** https://roboride.cc/itineraries
+- **Airport & In-Zone Hotels (70+ Airports):** https://roboride.cc/hotels
+- **San Francisco (SFO/SJC):** https://roboride.cc/itineraries/san-francisco
+- **Los Angeles (LAX):** https://roboride.cc/itineraries/los-angeles
+- **Phoenix & Scottsdale (PHX):** https://roboride.cc/itineraries/phoenix
+- **Austin (AUS):** https://roboride.cc/itineraries/austin
+- **Miami & Miami Beach (MIA/FLL):** https://roboride.cc/itineraries/miami
+- **Las Vegas (LAS):** https://roboride.cc/itineraries/las-vegas
+- **San Diego (SAN):** https://roboride.cc/itineraries/san-diego
+- **Dubai (DXB):** https://roboride.cc/itineraries/dubai
+- **Orlando (MCO):** https://roboride.cc/itineraries/orlando
+- **Nashville (BNA):** https://roboride.cc/itineraries/nashville
