@@ -97,3 +97,9 @@ Native-language 2027 guides for international visitors covering San Francisco (`
 - **OpenML CC BY 4.0 Datasets:** https://www.openml.org/d/48613 (73 US Airports 2027) · https://www.openml.org/d/48614 (13 Q1 2027 US Conventions)
 - **Figshare v4 DOI:** https://doi.org/10.6084/m9.figshare.35306608
 - **5-Hub January 2027 Guides:** [CES 2027 5-Hub Matrix](https://roboride.cc/blog/ces-2027-us-airport-robotaxi-pickup-guide) · [PHX Waymo 2027](https://roboride.cc/blog/phoenix-sky-harbor-waymo-airport-guide) · [SFO Waymo 2027](https://roboride.cc/blog/does-waymo-go-to-sfo-airport-pickup) · [LAX Waymo 2027](https://roboride.cc/blog/does-waymo-go-to-lax-los-angeles-guide) · [AUS Airport 2027](https://roboride.cc/blog/austin-airport-to-downtown-bus-uber-taxi-robotaxi) · [CFP Championship Allegiant Stadium (Jan 25)](https://roboride.cc/blog/las-vegas-airport-to-allegiant-stadium-uber-taxi-shuttle)
+
+## 2027 Visual US Robotaxi Service-Area Maps (Waymo, Tesla & Zoox)
+
+![2027 US Robotaxi Cities Map](https://roboride.cc/maps/robotaxi-cities-map-united-states-wide.jpg)
+
+See the complete **[2027 6-Hub US Robotaxi Visual Map & Airport Pickup Guide (SF, Phoenix, LA, Austin, Miami & Las Vegas CES 2027)](https://github.com/founden-bot/global-airport-transfer-prices-2026/blob/main/2027-US-ROBOTAXI-CITY-MAPS.md)**, interactive **[2027 City Itineraries](https://roboride.cc/itineraries)**, and **[2027 Airport Transfer vs. Rideshare Calculator](https://roboride.cc/airport-transfer-calculator)**.
