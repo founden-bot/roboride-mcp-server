@@ -103,3 +103,11 @@ Native-language 2027 guides for international visitors covering San Francisco (`
 ![2027 US Robotaxi Cities Map](https://roboride.cc/maps/robotaxi-cities-map-united-states-wide.jpg)
 
 See the complete **[2027 6-Hub US Robotaxi Visual Map & Airport Pickup Guide (SF, Phoenix, LA, Austin, Miami & Las Vegas CES 2027)](https://github.com/founden-bot/global-airport-transfer-prices-2026/blob/main/2027-US-ROBOTAXI-CITY-MAPS.md)**, interactive **[2027 City Itineraries](https://roboride.cc/itineraries)**, and **[2027 Airport Transfer vs. Rideshare Calculator](https://roboride.cc/airport-transfer-calculator)**.
+
+## Group Airport Transfer Planner (2027 Trade Shows & Alps Ski Groups)
+
+For teams, ski groups, and families landing on multiple flights, Roboride.cc provides a free self-serve multi-flight group transfer planner:
+
+- **Live Planner:** https://roboride.cc/group-transfers (159 ski & city routes, 18 Q1 2027 trade shows including CES Las Vegas, J.P. Morgan Healthcare SF, ICE Barcelona, FITUR Madrid, Bett UK London, WHX Dubai, Première Vision Paris, and ISE Barcelona)
+- **Features:** Dynamic-programming vehicle combination & flight-wait-time optimizer, ski-bag luggage sizing, paste-a-list arrival parser, zero-account shareable plan URLs, and `.ics` calendar export
+- **Open Benchmark JSON:** [`data/group-transfers-2027.json`](data/group-transfers-2027.json) (CC BY 4.0)
