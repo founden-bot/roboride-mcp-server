@@ -81,3 +81,13 @@ curl -s -X POST https://roboride.cc/api/mcp \
 - [Official MCP Registry Listings](https://registry.modelcontextprotocol.io/v0/servers?search=roboride)
 
 License: **CC BY 4.0** (data & docs) · Attribution: `Roboride.cc (https://roboride.cc)`
+
+## January 2027 US Mega-Convention Airport & Hotel Guides (Verified Jan 2, 2027)
+
+Direct traveler planners with verified airport taxi/Uber/Waymo/Zoox fares, shuttle schedules, bag-ban storage (`ROBORIDE` 5% off), Las Vegas Black Luxury SUVs (`ROBORIDE` priority CES/LAS dispatch), and live convention hotel maps:
+
+- **CES 2027 Las Vegas (Jan 5–9, LVCC & Venetian Expo):** [Interactive CES 2027 Arrival Planner](https://roboride.cc/ces-2027-planner?utm_source=github&utm_medium=mcp-repo&utm_campaign=jan27-conv-pull) · [CES Airport Robotaxi Guide](https://roboride.cc/blog/ces-2027-us-airport-robotaxi-pickup-guide?utm_source=github&utm_medium=mcp-repo&utm_campaign=jan27-conv-pull)
+- **NRF 2027 Retail's Big Show NYC (Jan 10–12, Javits Center):** [JFK / LGA / EWR → Javits Center Transfers & Hotels](https://roboride.cc/blog/nrf-2027-javits-center-nyc-airport-subway-shuttle-hotels?utm_source=github&utm_medium=mcp-repo&utm_campaign=jan27-conv-pull)
+- **J.P. Morgan Healthcare Conference 2027 San Francisco (Jan 11–14, Union Square):** [SFO → Union Square Waymo AirTrain & Transfers](https://roboride.cc/blog/jp-morgan-healthcare-conference-2027-sfo-union-square-waymo-hotels?utm_source=github&utm_medium=mcp-repo&utm_campaign=jan27-conv-pull)
+- **World of Concrete 2027 Las Vegas (Jan 19–21, LVCC):** [LVCC Cashless Parking, Shuttles, Monorail & LAS Rides](https://roboride.cc/blog/world-of-concrete-2027-las-vegas-lvcc-parking-shuttle-monorail?utm_source=github&utm_medium=mcp-repo&utm_campaign=jan27-conv-pull)
+- **SHOT Show 2027 Las Vegas (Jan 19–22, Venetian Expo & Caesars Forum):** [SHOT Show Shuttles, Parking & LAS Transfers](https://roboride.cc/blog/shot-show-2027-las-vegas-shuttle-schedule-venetian-caesars-parking?utm_source=github&utm_medium=mcp-repo&utm_campaign=jan27-conv-pull)
