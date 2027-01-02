@@ -1,0 +1,133 @@
+{
+  "name": "CES 2027 & January 2027 4-City US Robotaxi, Airport Pickup, Luggage & Transfer Reference (LAS, SFO, PHX, LAX)",
+  "version": "2027.01.02",
+  "verified_on": "2027-01-02",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "source": "https://roboride.cc",
+  "mcp_endpoints": {
+    "robotaxi_coverage": "https://roboride.cc/api/mcp",
+    "airport_rides": "https://roboride.cc/api/mcp/rides",
+    "ai_catalog": "https://roboride.cc/.well-known/ai-catalog.json",
+    "llms_txt": "https://roboride.cc/llms.txt"
+  },
+  "active_verified_promo_codes": [
+    {
+      "partner": "Bounce luggage storage",
+      "code": "ROBORIDE",
+      "discount": "5% off",
+      "notes": "Valid at LVCC, Venetian Expo, Strip, LAS, SFO, PHX, LAX"
+    },
+    {
+      "partner": "Kiwitaxi private transfers",
+      "code": "Roboride",
+      "discount": "5% off",
+      "ends_on": "2027-01-10"
+    },
+    {
+      "partner": "Airport.Online lounges",
+      "code": "ROBORIDE",
+      "discount": "5% off (1 use/user)",
+      "ends_on": "2027-06-01"
+    },
+    {
+      "partner": "Airport.Online Fast Track",
+      "code": "ROBORIDEFAST",
+      "discount": "5% off (1 use/user)",
+      "ends_on": "2027-06-01"
+    },
+    {
+      "partner": "Radical Storage",
+      "code": "blog10",
+      "discount": "10% off"
+    },
+    {
+      "partner": "Ubigi eSIM",
+      "code": "SNOWY",
+      "discount": "15% off data plans",
+      "ends_on": "2027-01-04"
+    },
+    {
+      "partner": "Airalo eSIM",
+      "code": "NEWTOAIRALO15",
+      "discount": "15% off first eSIM (up to $3)"
+    }
+  ],
+  "hubs": [
+    {
+      "airport_code": "LAS",
+      "city": "Las Vegas",
+      "event_focus_jan_2027": "CES 2027 (Jan 6-9; Media Days Jan 4-5), SHOT Show (Jan 19-22), CFP Championship (Jan 25)",
+      "robotaxi_status": "curbside-live",
+      "operators": "Zoox (every rider, 6am-3am), Waymo (phased rollout, 24/7)",
+      "exact_pickup_zone": "Zoox: T1 Level 0 near E Gates; T3 Level 0 second island outside Door 55. Waymo: T1 Level 0 across from terminal; T3 arrivals outer curb.",
+      "freeway_or_cabin_catch": "Zoox has no trunk (bags up to 28 in ride on cabin floor); Uber excludes Zoox airport trips; CES bans all rolling luggage inside LVCC & Venetian Expo halls.",
+      "robotaxi_est_usd": "Zoox $24-$28 / Waymo $19-$26 (LAS to LVCC/Strip)",
+      "uber_avg_usd": "$26 (to Strip/LVCC)",
+      "official_taxi_usd": "$30 flat (Zone 3 LVCC/North Strip)",
+      "fixed_transfer_from_usd": "Viator from $18/p; GetYourGuide $75 (up to 5p); Kiwitaxi 5% off w/ code Roboride (to Jan 10); Bookinglane chauffeur",
+      "luggage_storage_rule": "CES rolling bag ban (max 2 non-rolling bags under 12x17x6 in). Bounce near LVCC/Strip/LAS: 5% off w/ code ROBORIDE; Radical Storage 10% off w/ blog10.",
+      "lounge_day_pass": "The Club LAS ($60), United Club ($59); Airport.Online 5% off w/ ROBORIDE (to Jun 1)",
+      "roboride_airport_url": "https://roboride.cc/airports/las",
+      "roboride_guide_url": "https://roboride.cc/blog/ces-2027-us-airport-robotaxi-pickup-guide",
+      "roboride_luggage_url": "https://roboride.cc/luggage-storage/las-vegas-convention-center",
+      "verified_on": "2027-01-02"
+    },
+    {
+      "airport_code": "SFO",
+      "city": "San Francisco Bay Area",
+      "event_focus_jan_2027": "J.P. Morgan Healthcare Conference (Jan 11-14, Union Square) & winter Bay Area business travel",
+      "robotaxi_status": "sky-train-or-offsite",
+      "operators": "Waymo (phased/invited riders only, 24/7); Tesla Robotaxi (employee safety driver)",
+      "exact_pickup_zone": "NOT at domestic terminal curbs. Take free AirTrain to Rental Car Center (~15 min) or Grand Hyatt valet (~10 min), or walk to Intl Terminal Courtyard G Level 1.",
+      "freeway_or_cabin_catch": "Invite-only SFO access; Waymo excludes Oakland, Berkeley, Muir Woods, Sausalito, and Napa; nationwide freeway pause remains active.",
+      "robotaxi_est_usd": "Waymo $45-$60 (SFO to Union Square)",
+      "uber_avg_usd": "$47 (to Union Square)",
+      "official_taxi_usd": "~$57 meter + $6.00 SFO pickup fee (before traffic/tip); BART $11.80 to Powell St",
+      "fixed_transfer_from_usd": "Welcome Pickups from $64 (sedan); Viator from $31/p or $132/p van; GetYourGuide $180 (up to 4p); Bookinglane black car",
+      "luggage_storage_rule": "Waymo I-PACE fits 4 riders + ~2 large suitcases. Store extra bags near Union Square/SFO via Bounce (5% off w/ ROBORIDE).",
+      "lounge_day_pass": "LoungePair SFO (5 live options incl. Golden Gate Lounge, 6-mo open voucher); Airport.Online SFO (5% off w/ ROBORIDE)",
+      "roboride_airport_url": "https://roboride.cc/airports/sfo",
+      "roboride_guide_url": "https://roboride.cc/blog/does-waymo-go-to-sfo-airport-pickup",
+      "roboride_luggage_url": "https://roboride.cc/luggage-storage/sfo",
+      "verified_on": "2027-01-02"
+    },
+    {
+      "airport_code": "PHX",
+      "city": "Phoenix & Scottsdale",
+      "event_focus_jan_2027": "Winter Scottsdale/Phoenix travel, Waste Management & NBA All-Star prep (Feb 19-21)",
+      "robotaxi_status": "curbside-live",
+      "operators": "Waymo (every rider, 24/7)",
+      "exact_pickup_zone": "Terminals 3 & 4 Level 1 outer curb at South Door 8, or 24th Street / 44th Street PHX Sky Train stations.",
+      "freeway_or_cabin_catch": "Waymo paused commercial US freeway rides in Nov 2026: PHX to Scottsdale/Tempe/Chandler runs on surface streets only. State Farm Stadium (Glendale), North Scottsdale & Sedona are outside the zone.",
+      "robotaxi_est_usd": "Waymo $19-$26 (Downtown), $22-$30 (Old Town Scottsdale)",
+      "uber_avg_usd": "$22 (Downtown), $30 (Old Town Scottsdale)",
+      "official_taxi_usd": "$20 flat (Downtown), from $26 (Old Town Scottsdale)",
+      "fixed_transfer_from_usd": "Viator highway-routed car from $67/p or SUV $118/p; Kiwitaxi 5% off w/ Roboride; Bookinglane; DiscoverCars at PHX Rental Car Center",
+      "luggage_storage_rule": "Waymo Jaguar I-PACE fits ~2 large suitcases + 2 carry-ons (tight for golf clubs or 4 bags). PHX bag storage via Bounce (ROBORIDE 5% off).",
+      "lounge_day_pass": "LoungePair PHX (2 live passes incl. Escape Lounge); Airport.Online PHX (5% off w/ ROBORIDE)",
+      "roboride_airport_url": "https://roboride.cc/airports/phx",
+      "roboride_guide_url": "https://roboride.cc/blog/phoenix-sky-harbor-waymo-airport-guide",
+      "roboride_luggage_url": "https://roboride.cc/luggage-storage/phx",
+      "verified_on": "2027-01-02"
+    },
+    {
+      "airport_code": "LAX",
+      "city": "Los Angeles",
+      "event_focus_jan_2027": "January LA/Anaheim winter travel & NAMM Show 2027 (Jan 26-30, Anaheim)",
+      "robotaxi_status": "not-available",
+      "operators": "None at LAX terminals or LAX-it (Waymo operates across LA Westside to Downtown)",
+      "exact_pickup_zone": "No terminal or LAX-it pickup. Take free 24/7 LAX Metro Connector shuttle to LAX/Metro Transit Center (inside Waymo LA zone).",
+      "freeway_or_cabin_catch": "Waymo Dec 8 2026 map EXCLUDES Disneyland (21 mi outside, Orange County), Universal Studios Hollywood (2 mi outside despite Nov 3 news reports), Griffith Observatory (0.6 mi), Hollywood Bowl (0.2 mi), Malibu, Pasadena & Long Beach. INCLUDES Dodger Stadium, SoFi, Kia Forum & Union Station.",
+      "robotaxi_est_usd": "N/A from terminal (Waymo inside LA after Metro shuttle)",
+      "uber_avg_usd": "$57 (Downtown LA), $81 (Disneyland)",
+      "official_taxi_usd": "LADOT metered (from $104 to Disneyland)",
+      "fixed_transfer_from_usd": "Bookinglane (licensed direct LAX terminal curbside); Welcome Pickups from $75; Viator from $33/p or $199 6-seat Escalade; LAX-Disneyland from $130",
+      "luggage_storage_rule": "Avoid hauling suitcases onto LAX shuttle for Waymo. Drop bags near LAX/Santa Monica/Hollywood via Bounce (5% off w/ ROBORIDE).",
+      "lounge_day_pass": "Airport.Online LAX (5% off w/ ROBORIDE); United Club $59, Alaska Lounge $70, Admirals Club $79 (LoungePair has 0 LAX passes)",
+      "roboride_airport_url": "https://roboride.cc/airports/lax",
+      "roboride_guide_url": "https://roboride.cc/blog/can-you-take-a-waymo-to-disneyland-dodger-stadium-sphere",
+      "roboride_luggage_url": "https://roboride.cc/luggage-storage/lax",
+      "verified_on": "2027-01-02"
+    }
+  ]
+}
