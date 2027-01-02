@@ -4,6 +4,14 @@
 
 Free, zero-auth, read-only **Model Context Protocol (MCP)** servers over Streamable HTTP JSON-RPC 2.0, maintained by [Roboride.cc](https://roboride.cc/?utm_source=github&utm_medium=mcp-repo&utm_campaign=ces27-ai-pull).
 
+## CES 2027 Las Vegas Interactive Arrival Planner (Live)
+
+For travelers attending **CES 2027 Las Vegas (Jan 6–9, 2027)**, use the live interactive planner at **[roboride.cc/ces-2027-planner](https://roboride.cc/ces-2027-planner?utm_source=github&utm_medium=mcp-repo&utm_campaign=ces27-ai-pull)** to compare:
+- **LAS Airport → LVCC / Las Vegas Strip:** Official fixed-zone taxis ($22–$30 + event surcharge), Zoox free Strip stops (no LAS terminal pickup), pre-booked private transfers & shuttles, and EV rentals.
+- **LVCC Rolling-Luggage Ban Workarounds:** Same-day bag storage near LVCC and the Strip (`ROBORIDE` 5% off on Bounce; BagsAway North American hubs).
+- **Convention-Week Hotels & Lounges:** Live Strip/LVCC hotel availability, off-airport parking, and airport lounges (`ROBORIDE` / `ROBORIDEFAST` 5% off).
+- **A2A & Agent Discovery:** Live Agent Card at `https://roboride.cc/.well-known/agent-card.json` and MCP Server Card at `https://roboride.cc/.well-known/mcp/server-card.json`.
+
 ## Endpoints & AI Discovery Files
 
 | Surface | URL | Purpose |
